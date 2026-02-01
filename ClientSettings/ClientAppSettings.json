@@ -1,0 +1,15 @@
+{
+    "DFIntTaskSchedulerTargetFps": 60,
+    "FIntRenderShadowmapBias": 0.125,
+    "DFIntCSGLevelOfDetailSwitchingDistance": 250,
+    "DFIntCSGLevelOfDetailSwitchingDistanceL12": 500,
+    "DFIntCSGLevelOfDetailSwitchingDistanceL23": 750,
+    "DFIntCSGLevelOfDetailSwitchingDistanceL34": 1000,
+    "FIntTerrainArraySliceSize": 0,
+    "FFlagDisablePostFx": true,
+    "DFIntDebugFRMQualityLevelOverride": 2,
+    "FFlagOptimizeNetwork": true,
+    "FFlagHandleAltEnterFullscreenManually": false,
+    "FIntDebugForceMSAASamples": 1,
+    "FFlagDebugDisableTelemetryV2Event": true
+}
